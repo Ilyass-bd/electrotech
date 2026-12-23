@@ -1,0 +1,32 @@
+{
+  "name": "Electrotech",
+  "logo": "logo.svg",
+  "whatsappNumber": "",
+  "phone": "+212 5 00 00 00 00",
+  "address": { "fr": "12 avenue Exemple, Casablanca", "en": "12 Example Avenue, Casablanca", "ar": "12 شارع المثال، الدار البيضاء" },
+  "hours": { "fr": "Lundi au samedi, 9 h 30 à 20 h 30", "en": "Monday to Saturday, 9:30 to 20:30", "ar": "من الإثنين إلى السبت، 9:30 إلى 20:30" },
+  "delivery": { "fee": 40, "freeFrom": 1000 },
+  "colors": { "bg": "#eef1ff", "ink": "#121a4a", "muted": "#4c5478", "card": "#ffffff", "brand": "#121a4a", "brandInk": "#ffffff", "pick": "#ff7a59", "pickInk": "#20080a", "tag": "#ffd21f", "tagInk": "#101b33", "ok": "#0c6b45" },
+  "models": [ { "id": "nova5", "name": "Nova 5" }, { "id": "nova4", "name": "Nova 4" }, { "id": "orbits", "name": "Orbit S" }, { "id": "orbitmini", "name": "Orbit Mini" } ],
+  "defaultModel": "nova5",
+  "featured": "phone-nova5",
+  "weekDeals": ["buds-go", "laptop-lite", "charger-30", "phone-nova4"],
+  "pack": { "discount": 28, "items": ["case", "glass"], "chargers": ["charger-30", "charger-12"] },
+  "categories": ["phones", "laptops", "audio", "chargers", "accessories"],
+  "products": [
+    { "id": "phone-nova5", "category": "phones", "shape": "phone", "color": "#7d93e8", "price": 2190, "name": { "fr": "Nova 5, 128 Go", "en": "Nova 5, 128 GB", "ar": "نوفا 5، 128 جيغا" }, "info": { "fr": "Deux jours de batterie", "en": "Two-day battery", "ar": "بطارية ليومين" } },
+    { "id": "phone-nova4", "category": "phones", "shape": "phone", "color": "#7fc4b0", "price": 1590, "name": { "fr": "Nova 4, 64 Go", "en": "Nova 4, 64 GB", "ar": "نوفا 4، 64 جيغا" }, "info": { "fr": "Le bon choix à petit prix", "en": "Good value", "ar": "اختيار جيد بثمن مناسب" } },
+    { "id": "phone-orbits", "category": "phones", "shape": "phone", "color": "#e79a94", "price": 1290, "name": { "fr": "Orbit S", "en": "Orbit S", "ar": "أوربت S" }, "info": { "fr": "Grand écran, 64 Go", "en": "Large screen, 64 GB", "ar": "شاشة كبيرة، 64 جيغا" } },
+    { "id": "phone-orbitmini", "category": "phones", "shape": "phone", "color": "#d9b45a", "price": 890, "name": { "fr": "Orbit Mini", "en": "Orbit Mini", "ar": "أوربت ميني" }, "info": { "fr": "Petit et simple, 32 Go", "en": "Small and simple, 32 GB", "ar": "صغير وبسيط، 32 جيغا" } },
+    { "id": "laptop-lite", "category": "laptops", "shape": "laptop", "color": "#7d93e8", "price": 4990, "name": { "fr": "PC portable Lite 14\"", "en": "Lite 14\" laptop", "ar": "حاسوب لايت 14 بوصة" }, "info": { "fr": "8 Go, 256 Go, pour les études", "en": "8 GB, 256 GB, for study", "ar": "8 جيغا، 256 جيغا، للدراسة" } },
+    { "id": "laptop-pro", "category": "laptops", "shape": "laptop", "color": "#7fc4b0", "price": 7490, "name": { "fr": "PC portable Pro 15\"", "en": "Pro 15\" laptop", "ar": "حاسوب برو 15 بوصة" }, "info": { "fr": "16 Go, 512 Go, pour le travail", "en": "16 GB, 512 GB, for work", "ar": "16 جيغا، 512 جيغا، للعمل" } },
+    { "id": "buds-go", "category": "audio", "shape": "buds", "color": "#cfd4e2", "price": 249, "name": { "fr": "Écouteurs Air Go", "en": "Air Go earbuds", "ar": "سماعات إير غو" }, "info": { "fr": "Sans fil, Bluetooth", "en": "Wireless, Bluetooth", "ar": "لاسلكية، بلوتوث" } },
+    { "id": "buds-pro", "category": "audio", "shape": "buds", "color": "#f0c9c0", "price": 449, "name": { "fr": "Écouteurs Air Pro", "en": "Air Pro earbuds", "ar": "سماعات إير برو" }, "info": { "fr": "Réduction de bruit", "en": "Noise cancelling", "ar": "عزل الضجيج" } },
+    { "id": "charger-30", "category": "chargers", "shape": "charger", "color": "#cfd4e2", "price": 129, "fits": ["nova5", "nova4", "orbits"], "name": { "fr": "Chargeur rapide 30 W USB-C", "en": "30 W USB-C fast charger", "ar": "شاحن سريع 30 واط USB-C" }, "info": { "fr": "Câble inclus", "en": "Cable included", "ar": "مع الكابل" } },
+    { "id": "charger-12", "category": "chargers", "shape": "charger", "color": "#f3e2b3", "price": 69, "fits": ["orbitmini"], "name": { "fr": "Chargeur 12 W micro-USB", "en": "12 W micro-USB charger", "ar": "شاحن 12 واط micro-USB" }, "info": { "fr": "Câble inclus", "en": "Cable included", "ar": "مع الكابل" } },
+    { "id": "powerbank", "category": "chargers", "shape": "powerbank", "color": "#7fc4b0", "price": 189, "name": { "fr": "Batterie externe 10 000 mAh", "en": "10,000 mAh power bank", "ar": "بطارية خارجية 10000 ميلي أمبير" }, "info": { "fr": "Deux recharges en route", "en": "Two charges on the go", "ar": "شحنتان أثناء التنقل" } },
+    { "id": "case", "category": "accessories", "shape": "case", "color": "#e2674a", "price": 79, "perModel": true, "name": { "fr": "Coque souple", "en": "Soft case", "ar": "غلاف مرن" }, "info": { "fr": "Protège des chocs", "en": "Protects from drops", "ar": "يحمي من الصدمات" } },
+    { "id": "glass", "category": "accessories", "shape": "glass", "color": "#bfd4ff", "price": 49, "perModel": true, "name": { "fr": "Verre trempé", "en": "Screen protector", "ar": "زجاج واقي" }, "info": { "fr": "Protège l’écran", "en": "Protects the screen", "ar": "يحمي الشاشة" } },
+    { "id": "mouse", "category": "accessories", "shape": "mouse", "color": "#7d93e8", "price": 99, "fits": [], "name": { "fr": "Souris sans fil", "en": "Wireless mouse", "ar": "فأرة لاسلكية" }, "info": { "fr": "Pour PC portable", "en": "For laptops", "ar": "للحاسوب المحمول" } }
+  ]
+}

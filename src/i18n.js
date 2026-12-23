@@ -1,0 +1,36 @@
+// Interface texts. Product names and shop details are in site.config.json.
+export const strings = {
+  fr: {
+    language: 'Langue', search: 'Chercher : téléphone, chargeur…', results: 'Résultats', noResults: 'Aucun produit trouvé. Essayez « chargeur » ou « coque ».',
+    which: 'Quel téléphone avez-vous ?', other: 'Autre modèle', fitsTitle: 'Compatible avec votre {m}', universal: 'Pour tous les téléphones', otherHint: 'Écrivez-nous votre modèle, nous vérifions pour vous.', fitsWith: 'Va avec {m}', chooseModel: 'Choisir mon téléphone',
+    packName: 'Pack coque, verre, chargeur', save: 'Vous économisez {n} DH',
+    featured: 'Le téléphone de la semaine', categories: 'Rayons', deals: 'Les prix de la semaine', all: 'Tout', phones: 'Téléphones', laptops: 'PC portables', audio: 'Écouteurs', chargers: 'Chargeurs', accessories: 'Accessoires',
+    add: 'Ajouter', added: 'Ajouté', cart: 'Panier', viewCart: 'Voir mon panier', yourCart: 'Votre panier', empty: 'Votre panier est vide.', browse: 'Voir les produits', close: 'Fermer', less: 'Retirer un',
+    method: 'Comment la recevoir ?', delivery: 'Livraison', pickup: 'Retrait en boutique', free: 'Offerte', freeHint: 'Plus que {n} DH pour la livraison offerte.', subtotal: 'Sous-total', total: 'Total', payLater: 'Vous payez à la réception.',
+    name: 'Prénom', address: 'Adresse de livraison', note: 'Remarque (facultatif)', errorName: 'Écrivez votre prénom.', errorAddress: 'Écrivez votre rue, numéro et ville.',
+    send: 'Commander sur WhatsApp', readyTitle: 'Votre message est prêt', readyText: 'Appuyez sur le bouton, puis sur Envoyer dans WhatsApp. La boutique confirme le stock et votre commande.', openWhatsapp: 'Ouvrir WhatsApp', edit: 'Modifier', newOrder: 'Vider le panier',
+    hello: 'Bonjour', dh: 'DH', contact: 'Nous trouver', hours: 'Horaires', phone: 'Téléphone',
+  },
+  en: {
+    language: 'Language', search: 'Search: phone, charger…', results: 'Results', noResults: 'No product found. Try “charger” or “case”.',
+    which: 'Which phone do you have?', other: 'Another model', fitsTitle: 'Fits your {m}', universal: 'For any phone', otherHint: 'Send us your model and we will check for you.', fitsWith: 'Fits {m}', chooseModel: 'Choose my phone',
+    packName: 'Case, glass and charger pack', save: 'You save {n} DH',
+    featured: 'Phone of the week', categories: 'Departments', deals: 'This week’s prices', all: 'All', phones: 'Phones', laptops: 'Laptops', audio: 'Earbuds', chargers: 'Chargers', accessories: 'Accessories',
+    add: 'Add', added: 'Added', cart: 'Cart', viewCart: 'See my cart', yourCart: 'Your cart', empty: 'Your cart is empty.', browse: 'See the products', close: 'Close', less: 'Remove one',
+    method: 'How do you want it?', delivery: 'Delivery', pickup: 'Pick up in the shop', free: 'Free', freeHint: 'Only {n} DH more for free delivery.', subtotal: 'Subtotal', total: 'Total', payLater: 'You pay when you receive it.',
+    name: 'First name', address: 'Delivery address', note: 'Note (optional)', errorName: 'Enter your first name.', errorAddress: 'Enter your street, number and city.',
+    send: 'Order on WhatsApp', readyTitle: 'Your message is ready', readyText: 'Tap the button, then tap Send in WhatsApp. The shop confirms stock and your order.', openWhatsapp: 'Open WhatsApp', edit: 'Edit', newOrder: 'Empty the cart',
+    hello: 'Hello', dh: 'DH', contact: 'Find us', hours: 'Opening hours', phone: 'Phone',
+  },
+  ar: {
+    language: 'اللغة', search: 'ابحث: هاتف، شاحن…', results: 'النتائج', noResults: 'لم نجد أي منتج. جرب «شاحن» أو «غلاف».',
+    which: 'ما هو هاتفك؟', other: 'موديل آخر', fitsTitle: 'يناسب هاتفك {m}', universal: 'لجميع الهواتف', otherHint: 'أرسل لنا موديل هاتفك ونحن نتأكد لك.', fitsWith: 'يناسب {m}', chooseModel: 'اختر هاتفي',
+    packName: 'باك الغلاف والزجاج والشاحن', save: 'توفر {n} درهم',
+    featured: 'هاتف الأسبوع', categories: 'الأقسام', deals: 'أثمنة الأسبوع', all: 'الكل', phones: 'الهواتف', laptops: 'الحواسيب', audio: 'السماعات', chargers: 'الشواحن', accessories: 'الإكسسوارات',
+    add: 'أضف', added: 'تمت الإضافة', cart: 'السلة', viewCart: 'عرض سلتي', yourCart: 'سلتك', empty: 'سلتك فارغة.', browse: 'تصفح المنتجات', close: 'إغلاق', less: 'إزالة واحدة',
+    method: 'كيف تريد استلامها؟', delivery: 'التوصيل', pickup: 'الاستلام من المتجر', free: 'مجاني', freeHint: 'بقي {n} درهم للتوصيل المجاني.', subtotal: 'المجموع الفرعي', total: 'المجموع', payLater: 'الدفع عند الاستلام.',
+    name: 'الاسم', address: 'عنوان التوصيل', note: 'ملاحظة (اختياري)', errorName: 'اكتب اسمك.', errorAddress: 'اكتب الزنقة والرقم والمدينة.',
+    send: 'اطلب عبر واتساب', readyTitle: 'رسالتك جاهزة', readyText: 'اضغط على الزر ثم على إرسال في واتساب. المتجر يؤكد التوفر وطلبك.', openWhatsapp: 'فتح واتساب', edit: 'تعديل', newOrder: 'إفراغ السلة',
+    hello: 'مرحبا', dh: 'درهم', contact: 'أين تجدوننا', hours: 'أوقات العمل', phone: 'الهاتف',
+  },
+}
