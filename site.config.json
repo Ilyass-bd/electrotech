@@ -1,8 +1,8 @@
 {
   "name": "Electrotech",
   "logo": "logo.svg",
-  "whatsappNumber": "",
-  "phone": "+212 5 00 00 00 00",
+  "whatsappNumber": "+212701146769",
+  "phone": "+212 701 146 769",
   "address": { "fr": "12 avenue Exemple, Casablanca", "en": "12 Example Avenue, Casablanca", "ar": "12 شارع المثال، الدار البيضاء" },
   "hours": { "fr": "Lundi au samedi, 9 h 30 à 20 h 30", "en": "Monday to Saturday, 9:30 to 20:30", "ar": "من الإثنين إلى السبت، 9:30 إلى 20:30" },
   "delivery": { "fee": 40, "freeFrom": 1000 },
