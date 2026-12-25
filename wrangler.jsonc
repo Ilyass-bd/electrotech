@@ -1,0 +1,6 @@
+{
+  // Free static hosting on Cloudflare Workers.
+  "name": "electrotech",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./dist" }
+}
