@@ -10,7 +10,7 @@ export default function Product({ product, model, lang, t, onAdd }) {
   const blocked = product.perModel && !known
   return (
     <li className="card">
-      <div className="photo"><Art shape={product.shape} color={product.color} /></div>
+      <div className="photo"><Art id={product.id} size={120} /></div>
       <h3>{product.name[lang]}</h3>
       {fits && known && (product.perModel || product.fits.includes(model))
         ? <p className="ok">✓ {t.fitsWith.replace('{m}', known)}</p>

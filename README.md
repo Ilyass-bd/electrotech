@@ -36,7 +36,7 @@ Edit `site.config.json`.
 - `pack`: the discount, and one charger for every model.
 - `featured` and `weekDeals`: what is put forward this week.
 
-`whatsappNumber` uses the international format, for example `+212 6...`. Empty (the demo) lets you pick who receives the message. Products are drawings made for this demo (`src/Art.jsx`); replace them with the client's photos. Interface texts are in `src/i18n.js`, the page description in `index.html`.
+`whatsappNumber` uses the international format, for example `+212 6...`. Empty (the demo) lets you pick who receives the message. Product pictures are sample photos from Unsplash in `public/photos`; replace them with the client's own. Interface texts are in `src/i18n.js`, the page description in `index.html`.
 
 ## Run it
 
@@ -64,4 +64,4 @@ Cloudflare Pages: connect the repository, build command `npm run build`, output 
 
 ## Credits
 
-Fonts: Sora, Archivo and IBM Plex Sans Arabic (SIL Open Font License). Drawings and logo made for this project.
+Fonts: Sora, Archivo and IBM Plex Sans Arabic (SIL Open Font License). Logo made for this project. Photos from Unsplash (Unsplash License).

@@ -66,7 +66,7 @@ export default function Cart({ open, onClose, cart, setCart, lang, t }) {
                 const name = productName(config, l.id, lang, t)
                 return (
                   <li key={l.key}>
-                    <Art shape={p.shape} color={p.color} size={56} />
+                    <Art id={p.id} size={56} />
                     <div>
                       <strong>{name}</strong>
                       <small>{l.model ? `${modelName(config, l.model)}, ` : ''}{priceOf(config, l.id, l.model) * l.qty} {t.dh}</small>

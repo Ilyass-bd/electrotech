@@ -114,7 +114,7 @@ export default function App() {
               <p>{t.featured}</p>
               <h2>{featured.name[lang]}</h2>
               <p>{featured.info[lang]}</p>
-              <Art shape={featured.shape} color={featured.color} size={240} />
+              <Art id={featured.id} size={240} />
               <Price value={featured.price} t={t} />
               <button className="button" onClick={() => add(featured.id, null)}>{t.add}</button>
             </section>
