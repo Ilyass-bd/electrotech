@@ -1,4 +1,6 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* Colours of the search bar, side menu and advice chat. */
+:root { --h-bg: var(--bg); --h-card: var(--card); --h-ink: var(--ink); --h-muted: var(--muted); --h-soft: color-mix(in srgb, var(--brand) 12%, var(--card)); --h-button: var(--pick); --h-button-ink: var(--pickInk); --h-radius: 1rem; }
 html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--ink); font: 1rem/1.5 'Sora Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif; padding-bottom: 6rem; }
 h1, h2, h3 { line-height: 1.25; }
@@ -11,14 +13,13 @@ button { cursor: pointer; border: 0; background: none; }
 
 .head { background: var(--brand); color: var(--brandInk); border-radius: 0 0 1.8rem 1.8rem; padding-bottom: 1.3rem; margin-bottom: 1.6rem; }
 .wrap, main > section, footer { max-width: 64rem; margin-inline: auto; padding-inline: 1rem; }
-.top { display: flex; justify-content: space-between; align-items: center; padding-top: .8rem; }
-.brand { display: flex; align-items: center; gap: .5rem; min-height: 44px; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
+.top { display: flex; gap: .3rem; align-items: center; padding-top: .8rem; }
+.brand { margin-inline-end: auto; display: flex; align-items: center; gap: .5rem; min-height: 44px; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
 .cart-button { min-height: 44px; display: flex; align-items: center; gap: .5rem; }
 .cart-button span { min-width: 1.6rem; border-radius: 1rem; background: var(--pick); color: var(--pickInk); font-size: .85rem; font-weight: 700; text-align: center; }
 .languages { display: flex; margin-bottom: .4rem; }
 .languages button { min-height: 44px; padding: 0 .6rem; font-size: .9rem; }
 .languages button[aria-pressed='true'] { font-weight: 700; text-decoration: underline; text-underline-offset: .35rem; }
-.search { width: 100%; min-height: 48px; padding: 0 1rem; border: 0; border-radius: .8rem; background: var(--card); color: var(--ink); }
 .chooser { border: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .chooser legend { float: left; width: 100%; }
 .chooser label { position: relative; }
@@ -28,6 +29,8 @@ button { cursor: pointer; border: 0; background: none; }
 .chooser input:focus-visible + span { outline: 3px solid var(--tag); outline-offset: 2px; }
 
 main > section { margin-bottom: 2.4rem; }
+[tabindex='-1']:focus { outline: none; }
+.card:focus, .pack:focus { outline: 3px solid var(--pick); outline-offset: 2px; }
 .products { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.75rem, 1fr)); gap: .7rem; }
 .card { display: flex; flex-direction: column; gap: .3rem; min-width: 0; padding: .7rem; border-radius: 1.2rem; background: var(--card); animation: rise .35s ease-out; }
 .art { flex: none; max-width: 100%; object-fit: cover; border-radius: 12px; }
@@ -65,7 +68,7 @@ footer { padding-block: 1.5rem; color: var(--muted); }
 footer h2 { color: var(--ink); margin-bottom: .4rem; }
 
 .bar { position: fixed; inset-inline: 1rem; bottom: max(1rem, env(safe-area-inset-bottom)); max-width: 30rem; margin-inline: auto; display: flex; justify-content: space-between; min-height: 56px; align-items: center; padding: 0 1.4rem; border-radius: 3rem; background: var(--brand); color: var(--brandInk); font-weight: 600; box-shadow: 0 8px 24px #0004; animation: rise .25s ease-out; }
-.toast { position: fixed; bottom: 6rem; left: 50%; translate: -50%; pointer-events: none; z-index: 2; }
+.toast { position: fixed; bottom: 9.5rem; left: 50%; translate: -50%; pointer-events: none; z-index: 2; }
 .toast:not(:empty) { padding: .4rem 1.1rem; border-radius: 2rem; background: var(--card); color: var(--ink); box-shadow: 0 4px 16px #0004; }
 
 .sheet { width: min(100%, 32rem); max-width: 100%; max-height: 92dvh; margin: auto auto 0; border: 0; border-radius: 1.6rem 1.6rem 0 0; background: var(--bg); color: var(--ink); }
@@ -96,6 +99,9 @@ footer h2 { color: var(--ink); margin-bottom: .4rem; }
 .links { display: flex; justify-content: space-between; margin-top: .5rem; }
 .link { min-height: 44px; text-decoration: underline; }
 
+@media (min-width: 64rem) {
+  .head .wrap { max-width: 82rem; }
+}
 @media (min-width: 48rem) {
   .pack { grid-template-columns: 1fr auto; align-items: center; }
 }

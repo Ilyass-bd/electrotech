@@ -1,7 +1,7 @@
 // Interface texts. Product names and shop details are in site.config.json.
 export const strings = {
   fr: {
-    language: 'Langue', search: 'Chercher : téléphone, chargeur…', results: 'Résultats', noResults: 'Aucun produit trouvé. Essayez « chargeur » ou « coque ».',
+    language: 'Langue',
     which: 'Quel téléphone avez-vous ?', other: 'Autre modèle', fitsTitle: 'Compatible avec votre {m}', universal: 'Pour tous les téléphones', otherHint: 'Écrivez-nous votre modèle, nous vérifions pour vous.', fitsWith: 'Va avec {m}', chooseModel: 'Choisir mon téléphone',
     packName: 'Pack coque, verre, chargeur', save: 'Vous économisez {n} DH',
     featured: 'Le téléphone de la semaine', categories: 'Rayons', deals: 'Les prix de la semaine', all: 'Tout', phones: 'Téléphones', laptops: 'PC portables', audio: 'Écouteurs', chargers: 'Chargeurs', accessories: 'Accessoires',
@@ -12,7 +12,7 @@ export const strings = {
     hello: 'Bonjour', dh: 'DH', contact: 'Nous trouver', hours: 'Horaires', phone: 'Téléphone',
   },
   en: {
-    language: 'Language', search: 'Search: phone, charger…', results: 'Results', noResults: 'No product found. Try “charger” or “case”.',
+    language: 'Language',
     which: 'Which phone do you have?', other: 'Another model', fitsTitle: 'Fits your {m}', universal: 'For any phone', otherHint: 'Send us your model and we will check for you.', fitsWith: 'Fits {m}', chooseModel: 'Choose my phone',
     packName: 'Case, glass and charger pack', save: 'You save {n} DH',
     featured: 'Phone of the week', categories: 'Departments', deals: 'This week’s prices', all: 'All', phones: 'Phones', laptops: 'Laptops', audio: 'Earbuds', chargers: 'Chargers', accessories: 'Accessories',
@@ -23,7 +23,7 @@ export const strings = {
     hello: 'Hello', dh: 'DH', contact: 'Find us', hours: 'Opening hours', phone: 'Phone',
   },
   ar: {
-    language: 'اللغة', search: 'ابحث: هاتف، شاحن…', results: 'النتائج', noResults: 'لم نجد أي منتج. جرب «شاحن» أو «غلاف».',
+    language: 'اللغة',
     which: 'ما هو هاتفك؟', other: 'موديل آخر', fitsTitle: 'يناسب هاتفك {m}', universal: 'لجميع الهواتف', otherHint: 'أرسل لنا موديل هاتفك ونحن نتأكد لك.', fitsWith: 'يناسب {m}', chooseModel: 'اختر هاتفي',
     packName: 'باك الغلاف والزجاج والشاحن', save: 'توفر {n} درهم',
     featured: 'هاتف الأسبوع', categories: 'الأقسام', deals: 'أثمنة الأسبوع', all: 'الكل', phones: 'الهواتف', laptops: 'الحواسيب', audio: 'السماعات', chargers: 'الشواحن', accessories: 'الإكسسوارات',

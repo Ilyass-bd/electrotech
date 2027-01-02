@@ -1,0 +1,25 @@
+/* Side menu: beside the page on a wide screen, in a side panel otherwise. Colours (--h-...) are set in helper.css. */
+.menu-button { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: inherit; }
+.menu-button svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.sidebar { display: none; }
+.menu-group h2 { font-size: 1.05rem; margin: 0 0 .3rem; padding-inline: .9rem; }
+.menu-group ul { list-style: none; margin: 0; padding: 0; }
+.menu-group + .menu-group { margin-top: .8rem; padding-top: .8rem; border-top: 1px solid var(--h-soft); }
+.menu-group a, .menu-group button { display: flex; justify-content: space-between; align-items: center; gap: .5rem; width: 100%; min-height: 44px; padding: .3rem .9rem; border-radius: var(--h-radius); color: var(--h-ink); text-align: start; text-decoration: none; }
+.menu-group small { color: inherit; }
+.menu-group a:hover, .menu-group button:hover { background: var(--h-soft); }
+.menu-group [aria-current] { background: var(--h-button); color: var(--h-button-ink); font-weight: 600; }
+.drawer { width: min(19rem, 85vw); max-width: none; height: 100dvh; max-height: none; margin: 0; margin-inline-end: auto; padding: 0; border: 0; background: var(--h-bg); color: var(--h-ink); }
+.drawer::backdrop { background: #0009; }
+.drawer > nav { padding: 1rem; }
+.drawer .helper-close { display: block; margin-inline-start: auto; }
+.drawer[open] { animation: menu-in .25s ease-out; }
+[dir='rtl'] .drawer[open] { animation-name: menu-in-rtl; }
+@media (min-width: 64rem) {
+  .menu-button { display: none; }
+  .with-sidebar { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 1rem; max-width: 82rem; margin-inline: auto; }
+  .sidebar { display: block; align-self: start; position: sticky; top: 1rem; max-height: calc(100dvh - 2rem); overflow-y: auto; margin-inline-start: 1rem; padding: .3rem; }
+}
+@keyframes menu-in { from { transform: translateX(-100%); } }
+@keyframes menu-in-rtl { from { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .drawer[open] { animation: none; } }

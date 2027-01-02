@@ -4,12 +4,12 @@ import config from '../site.config.json'
 
 export const Price = ({ value, t }) => <span className="tag">{value.toLocaleString('fr-FR')} <small>{t.dh}</small></span>
 
-export default function Product({ product, model, lang, t, onAdd }) {
+export default function Product({ id, product, model, lang, t, onAdd }) {
   const known = modelName(config, model)
   const fits = product.perModel || product.fits?.length
   const blocked = product.perModel && !known
   return (
-    <li className="card">
+    <li className="card" id={id} tabIndex={id ? -1 : undefined}>
       <div className="photo"><Art id={product.id} size={120} /></div>
       <h3>{product.name[lang]}</h3>
       {fits && known && (product.perModel || product.fits.includes(model))
